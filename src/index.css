@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+@theme{
+/* colors */
+--color-Soft-Primary : #84D187;
+--color-Primary :#00B207;
+--color-Hard-Primary :#2C742F;
+--color-Warning : #FF8A00;
+--color-Danger :#EA4B48;
+
+
+ /* Gray */
+ --color-Gray9 : #1A1A1A;
+ --color-Gray8 : #333333;
+ --color-Gray7 : #4D4D4D;
+ --color-Gray6 : #666666;
+ --color-Gray5 : #808080;
+ --color-Gray4 : #808080;
+ --color-Gray3 : #B3B3B3;
+ --color-Gray2 : #CCCCCC;
+ --color-Gray1 : #E6E6E6;
+ --color-Gray0 : #F2F2F2;
+
+
+ /* Green */
+ --color-Green9 : #002603;
+ --color-Green8 : #173B1A;
+ --color-Green7 : #2B572E;
+ --color-Green6 : #406B42;
+ --color-Green5 : #618062;
+ --color-Green4 : #7A997C;
+ --color-Green3 : #96B297;
+ --color-Green2 : #B4CCB4;
+ --color-Green1 : #DAE5DA;
+ --color-Green0 : #EDF2EE;
+
+
+ /* Fonts */
+   --font-poppins: "Poppins", sans-serif;
+}
